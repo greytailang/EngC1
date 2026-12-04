@@ -1,5 +1,5 @@
 const courseOriginalSelector=screenEpisodeSelector;
-screenEpisodeSelector=function(){return `<div class="show-switch"><details><summary>${esc(screenCourse().show)} <span aria-hidden="true">⌄</span></summary><div class="show-options">${[...new Set(screenEpisodes.map(e=>e.show))].map(show=>`<button data-show="${esc(show)}" aria-pressed="${show===screenCourse().show}">${esc(show)}</button>`).join('')}</div></details></div>`+courseOriginalSelector();};
+screenEpisodeSelector=function(){return courseOriginalSelector();};
 const courseOriginalBind=screenBind;
 screenBind=function(){courseOriginalBind();document.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{const e=screenEpisodes.find(e=>e.show===b.dataset.show);screenSelectEpisode(e.id);render();});};
 const courseOriginalSourceLabel=bankEpisodeLabel;
