@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "example-show-s01e01",
+  "title": "Example Show S1E1",
+  "vocabulary": [],
+  "episodes": [
+    {
+      "id": "example-show-s01e01",
+      "show": "Example Show",
+      "season": 1,
+      "number": 1,
+      "code": "S01E01",
+      "title": "A difficult decision",
+      "summary": "示例故事：朋友讨论是否接受一份有风险的新工作。",
+      "theme": "选择与不确定性",
+      "question": "How should someone balance security and opportunity?",
+      "questionZh": "一个人应该如何平衡安全感与机会？",
+      "guide": "提出观点，给出具体理由和一个条件或例外。",
+      "url": "",
+      "watchUrl": "",
+      "expressions": [
+        {
+          "id": "example-show-s01e01-01",
+          "en": "weigh up",
+          "ipa": "/weɪ ʌp/",
+          "zh": "仔细权衡",
+          "collocations": "weigh up the options",
+          "example": "I need to weigh up the options before deciding.",
+          "translation": "决定前，我需要权衡各个选项。",
+          "kind": "phrase",
+          "origin": "episode",
+          "source": "Example Show S1E1 · 格式示例",
+          "category": "社会与工作",
+          "scene": "这是格式示例；实际内容需要核对剧本。",
+          "note": "此模板中的句子均为原创示例，不代表真实剧集台词。",
+          "level": "B2",
+          "priority": 4
+        },
+        {
+          "id": "example-show-s01e01-02",
+          "en": "take a chance on",
+          "ipa": "/teɪk ə tʃæns ɑːn/",
+          "zh": "冒险尝试；给……一个机会",
+          "collocations": "take a chance on a new idea",
+          "example": "I would take a chance on the idea if the risk were manageable.",
+          "translation": "如果风险可控，我会愿意尝试这个想法。",
+          "kind": "phrase",
+          "origin": "episode",
+          "source": "Example Show S1E1 · 格式示例",
+          "category": "社会与工作",
+          "scene": "这是格式示例；实际内容需要核对剧本。",
+          "note": "此模板中的句子均为原创示例，不代表真实剧集台词。",
+          "level": "B2",
+          "priority": 4
+        },
+        {
+          "id": "example-show-s01e01-03",
+          "en": "provided that",
+          "ipa": "/prəˈvaɪdɪd ðæt/",
+          "zh": "只要；条件是",
+          "collocations": "provided that + clause",
+          "example": "I would accept, provided that I had enough savings.",
+          "translation": "只要有足够积蓄，我就会接受。",
+          "kind": "pattern",
+          "origin": "episode",
+          "source": "Example Show S1E1 · 格式示例",
+          "category": "社会与工作",
+          "scene": "这是格式示例；实际内容需要核对剧本。",
+          "note": "此模板中的句子均为原创示例，不代表真实剧集台词。",
+          "level": "B2",
+          "priority": 4
+        }
+      ],
+      "listeningCues": [
+        {
+          "role": "sound",
+          "expressionId": "example-show-s01e01-01",
+          "scene": "示例场景，正式使用前替换为真实定位。",
+          "task": "听清表达和前后词的边界，核对连读与重音。"
+        },
+        {
+          "role": "meaning",
+          "expressionId": "example-show-s01e01-02",
+          "scene": "示例场景，正式使用前替换为真实定位。",
+          "task": "结合前后回应判断语气和意图。"
+        },
+        {
+          "role": "output",
+          "expressionId": "example-show-s01e01-03",
+          "scene": "示例场景，正式使用前替换为真实定位。",
+          "task": "想一个自己可以使用这个条件句的情境。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"english-in-focus","private":true,"version":"1.0.0","scripts":{"build":"node scripts/build.cjs","test":"node tests/content.cjs && node tests/progress.mjs","dev":"python3 -m http.server 4173 --directory dist"}}

@@ -1,0 +1,1154 @@
+[
+  {
+    "q": "The study ___ that flexible hours may improve retention.",
+    "opts": [
+      "proves",
+      "suggests",
+      "guarantees"
+    ],
+    "a": 1,
+    "ex": "Suggests matches limited evidence. Proves and guarantees express excessive certainty.",
+    "pair": [
+      "The study proves that…",
+      "The study suggests that…"
+    ],
+    "tag": "Hedging",
+    "id": "precision-001"
+  },
+  {
+    "q": "Choose the natural collocation.",
+    "opts": [
+      "make a research",
+      "do a research",
+      "conduct research"
+    ],
+    "a": 2,
+    "ex": "Research is normally uncountable: conduct research / carry out research. A study is countable.",
+    "pair": [
+      "make a research",
+      "conduct research"
+    ],
+    "tag": "Collocation",
+    "id": "precision-002"
+  },
+  {
+    "q": "The scheme was effective; ___, its long-term cost remains unclear.",
+    "opts": [
+      "however",
+      "therefore",
+      "for instance"
+    ],
+    "a": 0,
+    "ex": "However introduces a limitation. Therefore would imply a consequence.",
+    "pair": [
+      "It works. Therefore, cost is unclear.",
+      "It works. However, cost remains unclear."
+    ],
+    "tag": "Logic",
+    "id": "precision-003"
+  },
+  {
+    "q": "Which sentence is most precise?",
+    "opts": [
+      "Everyone is working from home now.",
+      "Remote work is increasingly common in some industries.",
+      "People always prefer remote work."
+    ],
+    "a": 1,
+    "ex": "Some industries defines the scope; increasingly common describes a trend without universal claims.",
+    "pair": [
+      "Everyone works from home.",
+      "Remote work is increasingly common in some industries."
+    ],
+    "tag": "Scope",
+    "id": "precision-004"
+  },
+  {
+    "q": "I look forward to ___ your proposal.",
+    "opts": [
+      "review",
+      "reviewing",
+      "reviewed"
+    ],
+    "a": 1,
+    "ex": "To is a preposition in look forward to, so it takes a noun or an -ing form.",
+    "pair": [
+      "look forward to review",
+      "look forward to reviewing"
+    ],
+    "tag": "Grammar",
+    "id": "precision-005"
+  },
+  {
+    "q": "Which request is polite and clear?",
+    "opts": [
+      "I want you to explain this now.",
+      "Could you clarify what you mean by “flexible”?",
+      "Maybe something could perhaps be said?"
+    ],
+    "a": 1,
+    "ex": "Could you clarify… is specific and appropriately polite. Precision does not require excessive indirectness.",
+    "pair": [
+      "I do not understand anything.",
+      "Could you clarify what you mean by…?"
+    ],
+    "tag": "Register",
+    "id": "precision-006"
+  },
+  {
+    "q": "The new system allows staff ___ requests online.",
+    "opts": [
+      "submit",
+      "to submit",
+      "submitting"
+    ],
+    "a": 1,
+    "ex": "Allow + person + to-infinitive: allows staff to submit.",
+    "pair": [
+      "allows staff submit",
+      "allows staff to submit"
+    ],
+    "tag": "Verb pattern",
+    "id": "precision-007"
+  },
+  {
+    "q": "Which sentence distinguishes correlation from causation?",
+    "opts": [
+      "More exercise causes better sleep, as the survey proves.",
+      "The survey found an association between exercise and sleep quality.",
+      "Exercise and sleep are the same thing."
+    ],
+    "a": 1,
+    "ex": "Found an association describes the result without introducing an unsupported causal claim.",
+    "pair": [
+      "X causes Y.",
+      "X is associated with Y."
+    ],
+    "tag": "Evidence",
+    "id": "precision-008"
+  },
+  {
+    "q": "Which phrase means a small but noticeable effect?",
+    "opts": [
+      "a modest improvement",
+      "a dramatic breakthrough",
+      "a complete transformation"
+    ],
+    "a": 0,
+    "ex": "Modest calibrates the size of the change; dramatic and complete would overstate it.",
+    "pair": [
+      "a huge improvement",
+      "a modest improvement"
+    ],
+    "tag": "Degree",
+    "id": "precision-009"
+  },
+  {
+    "q": "Choose the clearest professional sentence.",
+    "opts": [
+      "Due to the fact that it rained, the event was postponed.",
+      "Because it rained, the event was postponed.",
+      "The postponement of the event was effectuated by rain."
+    ],
+    "a": 1,
+    "ex": "Because expresses the same relation directly. Formal writing benefits from clarity, not inflated wording.",
+    "pair": [
+      "due to the fact that",
+      "because"
+    ],
+    "tag": "Concision",
+    "id": "precision-010"
+  },
+  {
+    "q": "The policy will take ___ next month.",
+    "opts": [
+      "affect",
+      "effect",
+      "effective"
+    ],
+    "a": 1,
+    "ex": "Take effect means begin to apply. Affect is normally a verb; effective is an adjective.",
+    "pair": [
+      "take affect",
+      "take effect"
+    ],
+    "tag": "Word choice",
+    "id": "precision-011"
+  },
+  {
+    "q": "Which response qualifies a disagreement?",
+    "opts": [
+      "You are absolutely wrong.",
+      "I see the benefit, although I am not convinced it would work for smaller teams.",
+      "It is bad in every situation."
+    ],
+    "a": 1,
+    "ex": "The sentence acknowledges a point, then narrows the disagreement to a specific context.",
+    "pair": [
+      "That will never work.",
+      "I am not convinced it would work for smaller teams."
+    ],
+    "tag": "Nuance",
+    "id": "precision-012"
+  },
+  {
+    "tag": "Collocation",
+    "q": "After examining the data, we can ___ a cautious conclusion.",
+    "opts": [
+      "draw",
+      "paint",
+      "pull"
+    ],
+    "a": 0,
+    "ex": "Draw a conclusion is the usual combination. Cautious limits the strength of the inference.",
+    "id": "precision-013",
+    "pair": [
+      "",
+      "draw"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "We need to ___ the issue before it affects more customers.",
+    "opts": [
+      "say",
+      "address",
+      "attend"
+    ],
+    "a": 1,
+    "ex": "Address an issue means deal with it. Attend normally needs to: attend to an issue.",
+    "id": "precision-014",
+    "pair": [
+      "",
+      "address"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "The report ___ serious concerns about data privacy.",
+    "opts": [
+      "rises",
+      "grows",
+      "raises"
+    ],
+    "a": 2,
+    "ex": "Raise concerns means bring worries to attention. Rise is intransitive.",
+    "id": "precision-015",
+    "pair": [
+      "",
+      "raises"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "The team ___ its deadline despite the delay.",
+    "opts": [
+      "met",
+      "found",
+      "caught"
+    ],
+    "a": 0,
+    "ex": "Meet a deadline means complete work by the required time.",
+    "id": "precision-016",
+    "pair": [
+      "",
+      "met"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "Before choosing a course, I want to make an ___ decision.",
+    "opts": [
+      "informative",
+      "informed",
+      "informing"
+    ],
+    "a": 1,
+    "ex": "An informed decision is based on relevant knowledge; informative describes something that provides information.",
+    "id": "precision-017",
+    "pair": [
+      "",
+      "informed"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "The change could have ___ consequences for small businesses.",
+    "opts": [
+      "far-reaching",
+      "far-away",
+      "long-distance"
+    ],
+    "a": 0,
+    "ex": "Far-reaching describes extensive effects, not physical distance.",
+    "id": "precision-018",
+    "pair": [
+      "",
+      "far-reaching"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "Please ___ responsibility for checking the final version.",
+    "opts": [
+      "make",
+      "do",
+      "take"
+    ],
+    "a": 2,
+    "ex": "Take responsibility for a task; make and do do not fit this noun pattern.",
+    "id": "precision-019",
+    "pair": [
+      "",
+      "take"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "The proposal ___ a balance between flexibility and consistency.",
+    "opts": [
+      "strikes",
+      "hits",
+      "beats"
+    ],
+    "a": 0,
+    "ex": "Strike a balance means find a workable compromise between competing needs.",
+    "id": "precision-020",
+    "pair": [
+      "",
+      "strikes"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "The two accounts are ___ different in one important respect.",
+    "opts": [
+      "heavy",
+      "fundamentally",
+      "strong"
+    ],
+    "a": 1,
+    "ex": "Fundamentally different means different at a basic level. An adverb modifies different.",
+    "id": "precision-021",
+    "pair": [
+      "",
+      "fundamentally"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "There is a ___ chance of rain, so bring a light jacket.",
+    "opts": [
+      "thin",
+      "narrow",
+      "slight"
+    ],
+    "a": 2,
+    "ex": "A slight chance is a small possibility. A narrow escape is a different collocation.",
+    "id": "precision-022",
+    "pair": [
+      "",
+      "slight"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "The new policy will ___ pressure on the support team.",
+    "opts": [
+      "put",
+      "do",
+      "make"
+    ],
+    "a": 0,
+    "ex": "Put pressure on someone is the standard pattern.",
+    "id": "precision-023",
+    "pair": [
+      "",
+      "put"
+    ]
+  },
+  {
+    "tag": "Collocation",
+    "q": "Her feedback helped me ___ insight into how customers decide.",
+    "opts": [
+      "win",
+      "gain",
+      "collect an"
+    ],
+    "a": 1,
+    "ex": "Gain insight into something means develop an understanding of it.",
+    "id": "precision-024",
+    "pair": [
+      "",
+      "gain"
+    ]
+  },
+  {
+    "tag": "Verb pattern",
+    "q": "I regret ___ the message without checking the attachment.",
+    "opts": [
+      "send",
+      "to sending",
+      "sending"
+    ],
+    "a": 2,
+    "ex": "Regret doing looks back at an action. Regret to inform introduces bad news.",
+    "id": "precision-025",
+    "pair": [
+      "",
+      "sending"
+    ]
+  },
+  {
+    "tag": "Verb pattern",
+    "q": "The delay prevented us ___ the meeting on time.",
+    "opts": [
+      "to join",
+      "from joining",
+      "for joining"
+    ],
+    "a": 1,
+    "ex": "Prevent someone from doing something is the required pattern.",
+    "id": "precision-026",
+    "pair": [
+      "",
+      "from joining"
+    ]
+  },
+  {
+    "tag": "Verb pattern",
+    "q": "We are considering ___ the launch until next month.",
+    "opts": [
+      "postponing",
+      "to postpone",
+      "postpone"
+    ],
+    "a": 0,
+    "ex": "Consider takes an -ing form when followed directly by a verb.",
+    "id": "precision-027",
+    "pair": [
+      "",
+      "postponing"
+    ]
+  },
+  {
+    "tag": "Verb pattern",
+    "q": "I am used to ___ with colleagues in different time zones.",
+    "opts": [
+      "work",
+      "worked",
+      "working"
+    ],
+    "a": 2,
+    "ex": "Be used to doing means be accustomed to it; used to work describes a past habit.",
+    "id": "precision-028",
+    "pair": [
+      "",
+      "working"
+    ]
+  },
+  {
+    "tag": "Verb pattern",
+    "q": "She suggested that we ___ the figures once more.",
+    "opts": [
+      "check",
+      "to check",
+      "checking"
+    ],
+    "a": 0,
+    "ex": "Suggest that we check is correct. Alternatively, she suggested checking the figures.",
+    "id": "precision-029",
+    "pair": [
+      "",
+      "check"
+    ]
+  },
+  {
+    "tag": "Grammar",
+    "q": "If I ___ about the closure, I would have taken another route.",
+    "opts": [
+      "would know",
+      "had known",
+      "have known"
+    ],
+    "a": 1,
+    "ex": "A past unreal condition uses if + past perfect, followed by would have + past participle.",
+    "id": "precision-030",
+    "pair": [
+      "",
+      "had known"
+    ]
+  },
+  {
+    "tag": "Grammar",
+    "q": "Had the team tested the update, they ___ the error earlier.",
+    "opts": [
+      "would have noticed",
+      "will notice",
+      "had noticed"
+    ],
+    "a": 0,
+    "ex": "Had the team tested is an inverted past unreal condition, equivalent to if the team had tested.",
+    "id": "precision-031",
+    "pair": [
+      "",
+      "would have noticed"
+    ]
+  },
+  {
+    "tag": "Grammar",
+    "q": "I wish I ___ more time to read at the moment.",
+    "opts": [
+      "have",
+      "will have",
+      "had"
+    ],
+    "a": 2,
+    "ex": "Wish + past form describes a present situation you would like to be different.",
+    "id": "precision-032",
+    "pair": [
+      "",
+      "had"
+    ]
+  },
+  {
+    "tag": "Verb pattern",
+    "q": "The service is worth ___ if you travel frequently.",
+    "opts": [
+      "to try",
+      "trying",
+      "try"
+    ],
+    "a": 1,
+    "ex": "Worth is followed by an -ing form here, not a to-infinitive.",
+    "id": "precision-033",
+    "pair": [
+      "",
+      "trying"
+    ]
+  },
+  {
+    "tag": "Verb pattern",
+    "q": "She insisted ___ paying for her own ticket.",
+    "opts": [
+      "to",
+      "for",
+      "on"
+    ],
+    "a": 2,
+    "ex": "Insist on doing something; insist that introduces a clause.",
+    "id": "precision-034",
+    "pair": [
+      "",
+      "on"
+    ]
+  },
+  {
+    "tag": "Grammar",
+    "q": "Neither of the two proposals ___ the main concern.",
+    "opts": [
+      "addresses",
+      "addressing",
+      "to address"
+    ],
+    "a": 0,
+    "ex": "With neither of the two proposals, singular addresses is the safest choice in formal written English.",
+    "id": "precision-035",
+    "pair": [
+      "",
+      "addresses"
+    ]
+  },
+  {
+    "tag": "Grammar",
+    "q": "Despite ___ little experience, she handled the situation calmly.",
+    "opts": [
+      "she had",
+      "having",
+      "to have"
+    ],
+    "a": 1,
+    "ex": "Despite takes a noun or -ing form. Use although if you want a full clause.",
+    "id": "precision-036",
+    "pair": [
+      "",
+      "having"
+    ]
+  },
+  {
+    "tag": "Hedging",
+    "q": "A small pilot study found a possible benefit. Which report is most accurate?",
+    "opts": [
+      "The method is guaranteed to work.",
+      "The pilot suggests a benefit, but larger studies are needed.",
+      "The method has no possible limitations."
+    ],
+    "a": 1,
+    "ex": "The second option reflects both the positive finding and the limited evidence.",
+    "id": "precision-037",
+    "pair": [
+      "",
+      "The pilot suggests a benefit, but larger studies are needed."
+    ]
+  },
+  {
+    "tag": "Scope",
+    "q": "A survey covered only software workers in one city. Which claim stays within its scope?",
+    "opts": [
+      "People everywhere prefer remote work.",
+      "Remote work is best for every industry.",
+      "Many respondents in this sample preferred remote work."
+    ],
+    "a": 2,
+    "ex": "In this sample avoids generalising beyond the surveyed group.",
+    "id": "precision-038",
+    "pair": [
+      "",
+      "Many respondents in this sample preferred remote work."
+    ]
+  },
+  {
+    "tag": "Degree",
+    "q": "Sales rose by 2 per cent. Which description avoids exaggeration?",
+    "opts": [
+      "Sales increased modestly.",
+      "Sales exploded.",
+      "Sales doubled."
+    ],
+    "a": 0,
+    "ex": "A modest increase fits a small change. Doubled would mean a 100 per cent increase.",
+    "id": "precision-039",
+    "pair": [
+      "",
+      "Sales increased modestly."
+    ]
+  },
+  {
+    "tag": "Nuance",
+    "q": "You support the aim but doubt the timetable. Choose the most precise response.",
+    "opts": [
+      "I oppose every part of the plan.",
+      "I support the aim, though the timetable seems unrealistic.",
+      "There is nothing about the plan worth discussing."
+    ],
+    "a": 1,
+    "ex": "Separate agreement with the goal from concern about how it will be delivered.",
+    "id": "precision-040",
+    "pair": [
+      "",
+      "I support the aim, though the timetable seems unrealistic."
+    ]
+  },
+  {
+    "tag": "Scope",
+    "q": "Which sentence says that some people may benefit, without promising benefits for all?",
+    "opts": [
+      "The course helps nobody.",
+      "The course will help everyone.",
+      "The course may help people who need structured practice."
+    ],
+    "a": 2,
+    "ex": "May marks possibility; the relative clause identifies a relevant group.",
+    "id": "precision-041",
+    "pair": [
+      "",
+      "The course may help people who need structured practice."
+    ]
+  },
+  {
+    "tag": "Evidence",
+    "q": "You heard a rumour but have no confirmation. Which wording is responsible?",
+    "opts": [
+      "The office may close, but the news is unconfirmed.",
+      "The office is definitely closing.",
+      "It is an established fact that the office has closed."
+    ],
+    "a": 0,
+    "ex": "State both the possibility and the lack of verification.",
+    "id": "precision-042",
+    "pair": [
+      "",
+      "The office may close, but the news is unconfirmed."
+    ]
+  },
+  {
+    "tag": "Nuance",
+    "q": "Which sentence allows for exceptions?",
+    "opts": [
+      "This always works.",
+      "This tends to work well for small teams.",
+      "This cannot ever fail."
+    ],
+    "a": 1,
+    "ex": "Tends to describes a usual pattern rather than an exceptionless rule.",
+    "id": "precision-043",
+    "pair": [
+      "",
+      "This tends to work well for small teams."
+    ]
+  },
+  {
+    "tag": "Evidence",
+    "q": "Absence of evidence is not proof of no effect. Which sentence reflects that?",
+    "opts": [
+      "We found no effect, so none can exist.",
+      "The treatment must work because we cannot disprove it.",
+      "This study did not detect an effect; a small effect remains possible."
+    ],
+    "a": 2,
+    "ex": "The last option distinguishes what was detected from what is possible.",
+    "id": "precision-044",
+    "pair": [
+      "",
+      "This study did not detect an effect; a small effect remains possible."
+    ]
+  },
+  {
+    "tag": "Register",
+    "q": "You need more detail from a colleague. Which request is clear and tactful?",
+    "opts": [
+      "Could you give a concrete example of what you mean?",
+      "Your explanation is useless.",
+      "Explain everything properly."
+    ],
+    "a": 0,
+    "ex": "A concrete, answerable request is clearer and less confrontational.",
+    "id": "precision-045",
+    "pair": [
+      "",
+      "Could you give a concrete example of what you mean?"
+    ]
+  },
+  {
+    "tag": "Register",
+    "q": "You must decline an invitation without sounding dismissive. Choose the best reply.",
+    "opts": [
+      "I have better things to do.",
+      "Thanks for inviting me. I cannot make it this time.",
+      "I do not care about your event."
+    ],
+    "a": 1,
+    "ex": "Acknowledge the invitation and state the limit without judging the event.",
+    "id": "precision-046",
+    "pair": [
+      "",
+      "Thanks for inviting me. I cannot make it this time."
+    ]
+  },
+  {
+    "tag": "Nuance",
+    "q": "Which sentence distinguishes a preference from an objective fact?",
+    "opts": [
+      "Working alone is objectively superior.",
+      "Everyone should work alone.",
+      "I find it easier to concentrate when I work alone."
+    ],
+    "a": 2,
+    "ex": "I find locates the claim in personal experience.",
+    "id": "precision-047",
+    "pair": [
+      "",
+      "I find it easier to concentrate when I work alone."
+    ]
+  },
+  {
+    "tag": "Hedging",
+    "q": "Choose a firm but non-absolute recommendation.",
+    "opts": [
+      "I would recommend a trial before making it permanent.",
+      "It is perhaps maybe possibly conceivable we might do something.",
+      "You must adopt it immediately in every case."
+    ],
+    "a": 0,
+    "ex": "Would recommend is clear advice. Precision does not require piling up hesitant words.",
+    "id": "precision-048",
+    "pair": [
+      "",
+      "I would recommend a trial before making it permanent."
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "The software is expensive. ___, it could reduce maintenance costs.",
+    "opts": [
+      "For example",
+      "Nevertheless",
+      "Therefore"
+    ],
+    "a": 1,
+    "ex": "Nevertheless introduces a benefit despite the preceding disadvantage.",
+    "id": "precision-049",
+    "pair": [
+      "",
+      "Nevertheless"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "The deadline was extended; ___, we had time to check the figures.",
+    "opts": [
+      "as a result",
+      "in contrast",
+      "for instance"
+    ],
+    "a": 0,
+    "ex": "As a result marks a consequence of the extension.",
+    "id": "precision-050",
+    "pair": [
+      "",
+      "as a result"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "The plan has several benefits. ___, it removes duplicate data entry.",
+    "opts": [
+      "However",
+      "Otherwise",
+      "For instance"
+    ],
+    "a": 2,
+    "ex": "For instance introduces one example of those benefits.",
+    "id": "precision-051",
+    "pair": [
+      "",
+      "For instance"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "Please save a local copy. ___, you may lose your work if the connection fails.",
+    "opts": [
+      "Similarly",
+      "Otherwise",
+      "Moreover"
+    ],
+    "a": 1,
+    "ex": "Otherwise introduces what may happen if you do not follow the instruction.",
+    "id": "precision-052",
+    "pair": [
+      "",
+      "Otherwise"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "The trial was short. ___, only twelve people took part.",
+    "opts": [
+      "Furthermore",
+      "Instead",
+      "Consequently"
+    ],
+    "a": 0,
+    "ex": "Furthermore adds a second limitation; the small sample is not a consequence of short duration.",
+    "id": "precision-053",
+    "pair": [
+      "",
+      "Furthermore"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "City A expanded its bus network. City B, ___, reduced evening services.",
+    "opts": [
+      "as a result",
+      "in other words",
+      "by contrast"
+    ],
+    "a": 2,
+    "ex": "By contrast compares opposite approaches.",
+    "id": "precision-054",
+    "pair": [
+      "",
+      "by contrast"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "The estimate excludes tax; ___, the final price will be higher.",
+    "opts": [
+      "nevertheless",
+      "therefore",
+      "for example"
+    ],
+    "a": 1,
+    "ex": "Therefore connects the excluded tax to the higher total.",
+    "id": "precision-055",
+    "pair": [
+      "",
+      "therefore"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "The proposal reduces cost. ___, it may also improve accessibility.",
+    "opts": [
+      "In addition",
+      "Instead",
+      "Despite"
+    ],
+    "a": 0,
+    "ex": "In addition introduces another possible advantage.",
+    "id": "precision-056",
+    "pair": [
+      "",
+      "In addition"
+    ]
+  },
+  {
+    "tag": "Concision",
+    "q": "Choose the direct equivalent of “at this point in time”.",
+    "opts": [
+      "in the distant past",
+      "eventually",
+      "now"
+    ],
+    "a": 2,
+    "ex": "Now usually communicates the same time reference more directly.",
+    "id": "precision-057",
+    "pair": [
+      "",
+      "now"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "The data are incomplete. ___, any conclusion should be tentative.",
+    "opts": [
+      "On the contrary",
+      "For this reason",
+      "For example"
+    ],
+    "a": 1,
+    "ex": "The incomplete data justify caution; they do not contradict it.",
+    "id": "precision-058",
+    "pair": [
+      "",
+      "For this reason"
+    ]
+  },
+  {
+    "tag": "Logic",
+    "q": "Which sentence explicitly states a condition for support?",
+    "opts": [
+      "I would support the plan provided that access remains affordable.",
+      "I support the plan because it exists.",
+      "I support the plan; moreover, it exists."
+    ],
+    "a": 0,
+    "ex": "Provided that means only if this condition is met.",
+    "id": "precision-059",
+    "pair": [
+      "",
+      "I would support the plan provided that access remains affordable."
+    ]
+  },
+  {
+    "tag": "Concision",
+    "q": "Choose the clearest version of “The implementation of the change will be carried out by our team.”",
+    "opts": [
+      "The change implementation operationalisation is ours.",
+      "Our team has implementation of change.",
+      "Our team will implement the change."
+    ],
+    "a": 2,
+    "ex": "An explicit subject and active verb make the responsibility clear.",
+    "id": "precision-060",
+    "pair": [
+      "",
+      "Our team will implement the change."
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "The new rule will ___ all applicants from January.",
+    "opts": [
+      "effect",
+      "affect",
+      "effective"
+    ],
+    "a": 1,
+    "ex": "Affect is a verb meaning influence. Effect is usually a noun, though it has other uses.",
+    "id": "precision-061",
+    "pair": [
+      "",
+      "affect"
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "Please ___ me to send the invoice tomorrow.",
+    "opts": [
+      "remind",
+      "remember",
+      "recall"
+    ],
+    "a": 0,
+    "ex": "Remind someone to do something; remember to do is what the person themself does.",
+    "id": "precision-062",
+    "pair": [
+      "",
+      "remind"
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "Can you ___ me your charger for ten minutes?",
+    "opts": [
+      "borrow",
+      "rent from",
+      "lend"
+    ],
+    "a": 2,
+    "ex": "Lend gives temporary use to someone; borrow receives it from someone.",
+    "id": "precision-063",
+    "pair": [
+      "",
+      "lend"
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "We need a more ___ estimate, not just a rough guess.",
+    "opts": [
+      "accurately",
+      "accurate",
+      "accuracy"
+    ],
+    "a": 1,
+    "ex": "The adjective accurate modifies estimate.",
+    "id": "precision-064",
+    "pair": [
+      "",
+      "accurate"
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "The main ___ is whether we have enough time.",
+    "opts": [
+      "issue",
+      "incident",
+      "event"
+    ],
+    "a": 0,
+    "ex": "Issue is a question or problem for consideration. Incident usually describes an occurrence.",
+    "id": "precision-065",
+    "pair": [
+      "",
+      "issue"
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "We need to ___ whether the policy achieved its aims.",
+    "opts": [
+      "access",
+      "excess",
+      "assess"
+    ],
+    "a": 2,
+    "ex": "Assess means evaluate; access means enter or obtain use of.",
+    "id": "precision-066",
+    "pair": [
+      "",
+      "assess"
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "Her explanation was ___: I could follow every step.",
+    "opts": [
+      "comprehensive of",
+      "comprehensible",
+      "comprehending"
+    ],
+    "a": 1,
+    "ex": "Comprehensible means understandable; comprehensive means wide-ranging or thorough.",
+    "id": "precision-067",
+    "pair": [
+      "",
+      "comprehensible"
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "The project is ___ feasible, but we still need funding.",
+    "opts": [
+      "technically",
+      "technical",
+      "technique"
+    ],
+    "a": 0,
+    "ex": "Technically feasible means possible in terms of the required methods or technology.",
+    "id": "precision-068",
+    "pair": [
+      "",
+      "technically"
+    ]
+  },
+  {
+    "tag": "Verb pattern",
+    "q": "The results depend ___ how the sample was selected.",
+    "opts": [
+      "of",
+      "from",
+      "on"
+    ],
+    "a": 2,
+    "ex": "Depend on is the standard prepositional pattern.",
+    "id": "precision-069",
+    "pair": [
+      "",
+      "on"
+    ]
+  },
+  {
+    "tag": "Word choice",
+    "q": "There were ___ complaints this month: eight instead of twenty.",
+    "opts": [
+      "less",
+      "fewer",
+      "little"
+    ],
+    "a": 1,
+    "ex": "Complaints are countable; fewer is the expected choice in careful written English.",
+    "id": "precision-070",
+    "pair": [
+      "",
+      "fewer"
+    ]
+  },
+  {
+    "tag": "Nuance",
+    "q": "Which sentence means the option is not necessarily suitable for everybody?",
+    "opts": [
+      "It does not work for everyone.",
+      "It does not work for anyone.",
+      "Nobody can benefit from it."
+    ],
+    "a": 0,
+    "ex": "Not everyone permits exceptions. Not anyone and nobody exclude all people.",
+    "id": "precision-071",
+    "pair": [
+      "",
+      "It does not work for everyone."
+    ]
+  },
+  {
+    "tag": "Register",
+    "q": "A friend seems upset, but you do not want to assume why. Choose the best question.",
+    "opts": [
+      "Why are you angry with me?",
+      "You obviously hate the plan, right?",
+      "You seem a little quiet. Is something on your mind?"
+    ],
+    "a": 2,
+    "ex": "Describe an observation and invite clarification rather than imposing a cause.",
+    "id": "precision-072",
+    "pair": [
+      "",
+      "You seem a little quiet. Is something on your mind?"
+    ]
+  }
+]
