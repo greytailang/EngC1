@@ -9,3 +9,5 @@ for(const e of ctx.screenEpisodes){vm.runInContext(`SCREEN_EPISODE=${JSON.string
 vm.runInContext("SCREEN_EPISODE='example-show-s01e01'",ctx);const selector=vm.runInContext('screenEpisodeSelector()',ctx);assert(selector.includes('Example Show'));assert(!selector.includes('The Pilot'));assert.equal(state.history['friends-s01e01-01'].attempts,8);assert.equal(state.history['friends-s01e01-01'].due,123);
 assert.equal(vm.runInContext("screenStatus(screenExpressions.find(e=>e.id==='friends-s01e01-02'))",ctx),'unmarked');
 console.log('PASS: public packs, hostile links, quote validation, 49 episodes × six steps, show-scoped picker, distinct cues, stable progress and fresh-user defaults.');
+
+ctx.lessons=[];vm.runInContext(fs.readFileSync('src/ui.js','utf8'),ctx);state.screen={};assert(vm.runInContext('dashboardProgress()',ctx).includes('0 / 49'));state.screen['friends-s01e01']={completed:true};assert(vm.runInContext('dashboardProgress()',ctx).includes('1 / 49'));console.log('PASS: dashboard uses actual completion records and includes new shows.');
