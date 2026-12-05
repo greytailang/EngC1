@@ -32,7 +32,24 @@ const statusChoices=[['unmarked','未标记'],['new','新词'],['review','待复
 function matchesStatuses(item,values){return values.includes('due')&&historyDue(item)||values.includes(historyEntryStatus(item));}
 function sortedLibraryItems(items){return items.map((item,index)=>({item,index,time:Date.parse(item.addedAt||'')||0})).sort((a,b)=>b.time-a.time||a.index-b.index).map(x=>x.item)}
 function personalVocabularyEntry(id){return (state.contentPacks||[]).some(pack=>pack.vocabulary.some(item=>item.id===id))}
-function deletePersonalEntry(id){const item=historyItems.find(x=>x.id===id);if(!item||!personalVocabularyEntry(id)||!confirm(`从个人词库删除「${item.en}」？`))return;localStorage.setItem('engc1-material-backup:'+Date.now(),JSON.stringify(state.contentPacks));state.contentPacks=state.contentPacks.map(pack=>({...pack,vocabulary:pack.vocabulary.filter(entry=>entry.id!==id)}));save();location.reload()}
+const removedEntries=new Map();
+function deletePersonalEntry(id){
+ const item=historyItems.find(x=>x.id===id);
+ if(!item||!personalVocabularyEntry(id))return;
+ const pack=state.contentPacks.find(p=>p.vocabulary.some(x=>x.id===id));
+ removedEntries.set(id,{packId:pack.id,entry:pack.vocabulary.find(x=>x.id===id)});
+ localStorage.setItem('engc1-material-backup:'+Date.now(),JSON.stringify(state.contentPacks));
+ state.contentPacks=state.contentPacks.map(p=>p.id===pack.id?{...p,vocabulary:p.vocabulary.filter(x=>x.id!==id)}:p);
+ save();
+ const card=document.querySelector(`[data-library-entry="${id}"]`);
+ if(card){card.classList.add('entry-removed');card.querySelector('.card-actions').innerHTML=`<span>已移出个人词库</span><button data-restore-entry="${id}">撤回</button>`;card.querySelector('[data-restore-entry]').onclick=()=>restorePersonalEntry(id)}
+}
+function restorePersonalEntry(id){
+ const removed=removedEntries.get(id);
+ if(!removed)return;
+ state.contentPacks=state.contentPacks.map(p=>p.id===removed.packId?{...p,vocabulary:[...p.vocabulary.filter(x=>x.id!==id),removed.entry]}:p);
+ removedEntries.delete(id);save();render();
+}
 function statusPicker(id,selected){return `<div class="status-filter"><span class="filter-title">学习状态</span><details id="${id}"><summary>${selected.length?selected.filter(v=>v!=='due').map(v=>statusChoices.find(x=>x[0]===v)?.[1]).filter(Boolean).slice(0,2).join('、')+(selected.length>2?` 等 ${selected.length} 项`:''):'选择状态'}<span aria-hidden="true">⌄</span></summary><div class="status-options"><label class="select-all"><input type="checkbox" data-status-all ${selected.length===statusChoices.length?'checked':''}>全选</label>${statusChoices.map(([v,t])=>`<label><input type="checkbox" value="${v}" ${selected.includes(v)?'checked':''}>${t}</label>`).join('')}</div></details></div>`;}
 function bindStatusPicker(id,onChange){const root=document.getElementById(id);root?.querySelectorAll('input').forEach(input=>input.onchange=()=>{if(input.hasAttribute('data-status-all'))root.querySelectorAll('input[value]').forEach(box=>box.checked=input.checked);const values=[...root.querySelectorAll('input[value]:checked')].map(x=>x.value);root.querySelector('[data-status-all]').checked=values.length===statusChoices.length;onChange(values);root.querySelector('summary').firstChild.textContent=values.length?values.filter(v=>v!=='due').map(v=>statusChoices.find(x=>x[0]===v)?.[1]).filter(Boolean).slice(0,2).join('、')+(values.length>2?` 等 ${values.length} 项`:''):'选择状态';});}
 
@@ -45,3 +62,5 @@ const builtInParts={
 };
 const builtInPartMap=new Map(Object.entries(builtInParts).flatMap(([part,words])=>words.match(/(?:gravy boat|engagement ring|bank statement|fabric softener|credit card|life partner|animal control|boarding pass|age-appropriate|low-budget|\S+)/g).map(word=>[word,part])));
 function partOfSpeech(item){const labels={noun:'名词',verb:'动词',adjective:'形容词',adverb:'副词',pronoun:'代词',preposition:'介词',conjunction:'连词',interjection:'感叹词',n:'名词',v:'动词',adj:'形容词',adv:'副词'};const raw=(item.partOfSpeech||item.pos||'').trim().toLowerCase().replace(/\.$/,'');return labels[raw]||item.partOfSpeech||item.pos||labels[builtInPartMap.get(item.en.toLowerCase())]||(item.kind==='pattern'?'句型':item.kind==='phrase'?'词组':'')}
+
+function displayIpa(item){return item.ipa||screenExpressions.find(e=>screenID(e.id)===item.id&&e.ipa)?.ipa||''}
