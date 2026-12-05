@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>生成剧集材料 · English in Focus</title><link rel="stylesheet" href="style.css">
+<style>main{margin:0 auto;max-width:900px;padding:32px 24px}.guide-head{display:flex;align-items:center;justify-content:space-between;gap:14px}.guide-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.guide-fields label{display:block;font-size:14px;color:var(--muted)}.guide-fields input{margin-top:5px}.guide-prompt{white-space:pre-wrap;overflow:auto;max-height:58vh;font:13px/1.7 ui-monospace,monospace}.guide-note{font-size:14px;color:var(--muted)}@media(max-width:650px){main{padding:20px}.guide-fields{grid-template-columns:1fr}.guide-head{align-items:flex-start;flex-direction:column}}</style>
+<main><a href="index.html#screen">← 返回剧集学习</a><div class="guide-head"><h1>生成剧集材料</h1><button id="copy" class="primary">复制提示词</button></div>
+<p>填写学习范围，再把提示词发给你使用的内容生成工具。收到文件后，回到剧集学习上传；页面会先检查集数和重复内容，再由你确认导入。</p>
+<div class="card guide-fields">
+<label>剧名<input id="show" type="text" value="Friends" placeholder="例如 Friends"></label>
+<label>季／集范围（可自由填写）<input id="range" type="text" value="第一季" placeholder="例如 第一季、S2E1–E3、第一季所有集"></label>
+<label>学习目标<input id="goal" type="text" value="B2 → C1" placeholder="例如 B2 → C1"></label>
+<label>学习侧重<input id="focus" type="text" value="真实语流、搭配和观点表达" placeholder="例如 职场表达、语气与潜台词"></label>
+</div>
+<p class="guide-note">单文件最多 450 KB、100 集，每集最多 100 项表达。建议每批生成 1–3 集、每集约 8–12 项本集表达；若填写整季，请让工具分批输出多个文件。个人材料与学习进度合计还需控制在约 480 KB 内。</p>
+<div class="card guide-prompt" id="prompt"></div><p id="copied" role="status"></p>
+</main><script>
+const field=id=>document.getElementById(id).value.trim();
+function render(){document.querySelector('#prompt').textContent=`请为 English in Focus 生成可导入的英语剧集学习材料。
+剧名：${field('show')||'请先填写剧名'}
+季／集范围：${field('range')||'请先填写范围'}（自由范围；若为整季，请逐集核查并分批输出）
+学习者目标：${field('goal')||'B2 → C1'}
+学习侧重：${field('focus')||'真实语流、搭配和观点表达'}
+
+请先查找并打开可信、可合法访问的剧本或字幕正文，核对剧名、集号、标题和实际对话，并在每集 url 中记录 HTTPS 来源。仅找到导航页、不能访问正文或不能验证时，先说明缺口，不捏造台词或来源；不得将原创例句冒充剧中原句。观看链接无法核实时留空。尊重版权，仅在核实后引用必要的极短原句，不输出完整剧本。
+
+选词须严格按上方学习目标判断：以 B2 → C1 为例，B1 或 B2 初级常见词不要作为单独 word 收录；若简单词在本集有值得学的特殊用法，优先收录实际语境中的多词搭配、短语或句型，并解释其价值。只有确有 C1 左右迁移价值的词才单独收录。不要为凑数加入简单词，不把难度标签伪装为官方评级。每集建议 8–12 项高价值本集表达，再加 2–4 项标记 origin:"topic" 的原创观点拓展表达；不足时如实减少。优先可迁移的语块、讽刺与潜台词、介词搭配、委婉说法、观点表达。先按英文和语义去重；同一表达跨集出现时每集可保留不同 occurrence ID，但不得重复生成同一集。
+
+请只输出合法 UTF-8 JSON 文件，不加代码围栏、解释或注释。顶层必须有 schemaVersion:1、稳定小写连字符 id、title、vocabulary:[]、episodes:[...]。剧集词条仅放在各集 expressions 中，不复制到 vocabulary。每集必填 id、show、season（整数）、number（整数）、code（如 S1E2）、title、summary、theme、question、questionZh、guide、expressions；url、watchUrl 使用已核实 HTTPS 链接或空字符串。每集至少三项不同的 origin:"episode" 表达。问题应允许不同观点，guide 提示理由、例子与例外。
+
+每个表达必填 id、en、ipa、zh、collocations、example、translation、kind、origin、source、note、scene。kind 只能是 word、phrase、pattern；多词用法一般用 phrase，完整句型用 pattern。建议填写 level（B1/B2/C1/C2）、priority（1–5）、category；独立单词可加 partOfSpeech。example 与 translation 是原创迁移例句和译文。已验证的剧中原句才可成套填写 originalQuote、originalTranslation、speaker、sourceUrl、verification:"verified"；否则省略整套字段，必要时用 searchAnchor。不要猜时间戳或未经音频验证的弱读。
+
+每集 listeningCues 恰好三个，role 分别 sound、meaning、output；各自的 expressionId 必须指向该集三个不同的本集表达，scene 和 task 写具体情境与任务。音频未经核实时只写可观察的听辨任务，不断言具体发音。
+
+为每集和每个表达使用稳定且唯一的小写连字符 id。修订已有内容时保留原 id，避免影响已有学习记录。不要包含学习状态、到期时间、复习次数或个人隐私。先检查 JSON 可解析、季集编号一致、ID 无冲突、来源真实、翻译自然、词汇难度符合目标。
+
+单文件不超过 450 KB，最多 100 集、每集最多 100 项表达。建议每批只输出 1–3 集，独立词条每批 30–50 项；如果范围更大，分批输出多个不同 pack id 的文件，每批均有完整顶层结构，且每集只出现在一个文件里。请先输出第一批文件。`;}
+document.querySelectorAll('input').forEach(input=>input.addEventListener('input',render));render();
+document.querySelector('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(document.querySelector('#prompt').textContent);document.querySelector('#copied').textContent='已复制'}catch{document.querySelector('#copied').textContent='复制失败，请选中提示词手动复制'}};
+</script></html>
